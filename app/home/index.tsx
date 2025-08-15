@@ -570,8 +570,8 @@ export default function Home() {
               <div className="text-center py-8 text-gray-500">
                 <div className="text-6xl mb-4">🔍</div>
                 <p>
-                  No data queried yet. Enter a hash and click "Query Data" to
-                  see results.
+                  No data queried yet. Enter a hash and click &quot;Query
+                  Data&quot; to see results.
                 </p>
               </div>
             )}
